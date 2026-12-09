@@ -1,14 +1,14 @@
 {
-	"name": "frapetti-dev",
-	"owner": { "name": "frapetti-dev" },
-	"metadata": { "description": "frapetti-dev omp extensions and skills" },
+	"name": "fompp",
+	"owner": { "name": "fompp" },
+	"metadata": { "description": "fompp omp extensions and skills" },
 	"plugins": [
-		{ "name": "pi-secret", "description": "Ask the user for a secret through a masked prompt and hand the agent only a file path", "category": "security", "source": { "source": "github", "repo": "frapetti-dev/pi-secret", "ref": "main" } },
-		{ "name": "usage-bar", "description": "Subscription usage widget", "category": "productivity", "source": { "source": "github", "repo": "frapetti-dev/usage-bar", "ref": "main" } },
-		{ "name": "pi-ssh", "description": "Safe SSH connect, remote commands and file transfer", "category": "development", "source": { "source": "github", "repo": "frapetti-dev/pi-ssh", "ref": "main" } },
-		{ "name": "pi-ponytail", "description": "Ponytail minimal-code mode: extension and skills", "category": "development", "source": { "source": "github", "repo": "frapetti-dev/pi-ponytail", "ref": "main" } },
-		{ "name": "ansible-vaults", "description": "ansible_vault tool for Ansible Vault files", "category": "security", "source": { "source": "github", "repo": "frapetti-dev/ansible-vaults", "ref": "main" } },
-		{ "name": "pi-verdict", "description": "Permission gate that allows, asks or blocks tool calls", "category": "security", "source": { "source": "github", "repo": "frapetti-dev/pi-verdict", "ref": "main" } },
-		{ "name": "tern-ui", "description": "Agent skill for building native Tern terminal UI", "category": "development", "source": { "source": "github", "repo": "frapetti-dev/tern-ui", "ref": "main" } }
+		{"name": "secret", "description": "Ask the user for a secret through a masked prompt and hand the agent only a file path", "category": "security", "version": "2.1.0", "source": {"source": "github", "repo": "fompp/secret", "ref": "v2.1.0", "sha": "1d548dbb5ac1bdc69bbf1bddffc04d2b5b5eec15"}},
+		{"name": "usage-bar", "description": "Subscription usage widget", "category": "productivity", "version": "1.1.0", "source": {"source": "github", "repo": "fompp/usage-bar", "ref": "v1.1.0", "sha": "dda8c8bc15436b14d79789c172fa1f7bbd83fd4c"}},
+		{"name": "ssh", "description": "Safe SSH connect, remote commands and file transfer", "category": "development", "version": "0.7.0", "source": {"source": "github", "repo": "fompp/ssh", "ref": "v0.7.0", "sha": "ebd88b404b6bf7cfcfc6e3e971c99e23501bceb3"}},
+		{"name": "ponytail", "description": "Ponytail minimal-code mode: extension and skills", "category": "development", "version": "1.1.0", "source": {"source": "github", "repo": "fompp/ponytail", "ref": "v1.1.0", "sha": "9a769a2fe3d709b85a1b0f2430b5a38e97fe0826"}},
+		{"name": "ansible-vaults", "description": "ansible_vault tool for Ansible Vault files", "category": "security", "version": "1.1.0", "source": {"source": "github", "repo": "fompp/ansible-vaults", "ref": "v1.1.0", "sha": "e541f00e0f6b5324196e662b00f032ac6c78755e"}},
+		{"name": "verdict", "description": "Permission gate that allows, asks or blocks tool calls", "category": "security", "version": "2.3.0", "source": {"source": "github", "repo": "fompp/verdict", "ref": "v2.3.0", "sha": "50a9156a9e9db8c3067d23360d72d6cc1b7ff510"}},
+		{"name": "tern-ui", "description": "Agent skill for building native Tern terminal UI", "category": "development", "version": "0.3.0", "source": {"source": "github", "repo": "fompp/tern-ui", "ref": "v0.3.0", "sha": "abd9f0d22cd80332513aa92c0f9c72a94fa67dc3"}}
 	]
 }
