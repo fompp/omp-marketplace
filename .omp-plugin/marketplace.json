@@ -8,7 +8,7 @@
 		{"name": "ssh", "description": "Safe SSH connect, remote commands and file transfer", "category": "development", "version": "0.7.0", "source": {"source": "github", "repo": "fompp/ssh", "ref": "v0.7.0", "sha": "ebd88b404b6bf7cfcfc6e3e971c99e23501bceb3"}},
 		{"name": "ponytail", "description": "Ponytail minimal-code mode: extension and skills", "category": "development", "version": "1.1.0", "source": {"source": "github", "repo": "fompp/ponytail", "ref": "v1.1.0", "sha": "9a769a2fe3d709b85a1b0f2430b5a38e97fe0826"}},
 		{"name": "ansible-vaults", "description": "ansible_vault tool for Ansible Vault files", "category": "security", "version": "1.1.0", "source": {"source": "github", "repo": "fompp/ansible-vaults", "ref": "v1.1.0", "sha": "e541f00e0f6b5324196e662b00f032ac6c78755e"}},
-		{"name": "verdict", "description": "Permission gate that allows, asks or blocks tool calls", "category": "security", "version": "2.3.0", "source": {"source": "github", "repo": "fompp/verdict", "ref": "v2.3.0", "sha": "50a9156a9e9db8c3067d23360d72d6cc1b7ff510"}},
+		{"name": "verdict", "description": "Permission gate that allows, asks or blocks tool calls", "category": "security", "version": "2.4.0", "source": {"source": "github", "repo": "fompp/verdict", "ref": "v2.4.0", "sha": "26cac9a6b6d5e9ce77060becf69e23a60cff2034"}},
 		{"name": "tern-ui", "description": "Agent skill for building native Tern terminal UI", "category": "development", "version": "0.3.0", "source": {"source": "github", "repo": "fompp/tern-ui", "ref": "v0.3.0", "sha": "abd9f0d22cd80332513aa92c0f9c72a94fa67dc3"}}
 	]
 }

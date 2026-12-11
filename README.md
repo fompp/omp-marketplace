@@ -9,7 +9,7 @@
 | ssh | extension | 0.7.0 | Safe SSH connect, remote commands and file transfer |
 | ponytail | extension + skills | 1.1.0 | Ponytail minimal-code mode |
 | ansible-vaults | extension | 1.1.0 | ansible_vault tool for Ansible Vault files |
-| verdict | extension | 2.3.0 | Permission gate that allows, asks or blocks tool calls |
+| verdict | extension | 2.4.0 | Permission gate that allows, asks or blocks tool calls |
 | tern-ui | skill | 0.3.0 | Agent skill for building native Tern terminal UI |
 
 ## Usage
